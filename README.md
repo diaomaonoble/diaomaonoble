@@ -23,7 +23,8 @@ Every tool ships with **plain-text auditable source**, **offline verification te
 | 11 | [**ragflow-enriched-retrieval**](https://github.com/diaomaonoble/ragflow-enriched-retrieval) | [⬇️ `RAGFlow-Enriched-Retrieval-v1.0.0.zip`](https://github.com/diaomaonoble/ragflow-enriched-retrieval/releases/download/v1.0.0/RAGFlow-Enriched-Retrieval-v1.0.0.zip) | `F5CAE32FBD978295…` | [SHA256](https://github.com/diaomaonoble/ragflow-enriched-retrieval/releases/download/v1.0.0/CHECKSUMS.sha256) |
 | 12 | [**practical-agent-skills**](https://github.com/diaomaonoble/practical-agent-skills) | [⬇️ `Practical-Agent-Skills-v1.0.0.zip`](https://github.com/diaomaonoble/practical-agent-skills/releases/download/v1.0.0/Practical-Agent-Skills-v1.0.0.zip) | `F7D5D49E66500DB6…` | [SHA256](https://github.com/diaomaonoble/practical-agent-skills/releases/download/v1.0.0/CHECKSUMS.sha256) |
 
-> 💡 下载完直接把解压文件夹交给你电脑里的 AI（Claude Code / Antigravity / Cursor / Codex / Hermes），照着包里的 `PROMPTS_FOR_AI.md`（或 `PROMPTS_FOR_FRIENDS.md`）粘贴即可全自动安装和跑通！
+> 💡 下载完直接把解压文件夹交给你电脑里的 AI（Claude Code / Antigravity / Cursor / Codex / Hermes），照着包里的 `PROMPTS_FOR_AI.md`（或 `PROMPTS_FOR_FRIENDS.md`）粘贴即可全自动安装和跑通！  
+> ⭐ **防走丢小提示**：觉得哪个工具顺手，欢迎点进对应仓库给右上角点个 **Star** 收藏一下，后面发新版或补丁也能第一时间找到～
 <!-- DIRECT_WALL_END -->
 
 ---
@@ -35,7 +36,7 @@ Every tool ships with **plain-text auditable source**, **offline verification te
 ### 🧠 Multi-AI Infrastructure & Closed-Loop Engineering
 - [**ai-epistemology**](https://github.com/diaomaonoble/ai-epistemology) ⭐ *Flagship* — Give ALL your AI agents one shared anti-mistake brain: zero-dep stdio MCP server + code-level enforcement hooks + **hot-pluggable Author/Domain Experience Packs** (plug in a composite 52-lesson author cartridge in 1 command, unplug anytime with zero residue).
 - [**agent-engineering-cybernetics**](https://github.com/diaomaonoble/agent-engineering-cybernetics) — Closed-loop multi-agent control system inspired by Qian Xuesen's *Engineering Cybernetics*: persistent blackboard state machine, budget/safety governor & real script sensors.
-- [**teach-ai-anything**](https://github.com/diaomaonoble/teach-ai-anything) — Record any web workflow once (4K screen + clicks + hovers + voice + live XHR/Fetch APIs & field schemas) and auto-compile an AI-executable playbook.
+- [**teach-ai-anything**](https://github.com/diaomaonoble/teach-ai-anything) ⭐ *Flagship* — Record any web workflow once (4K screen + clicks + hovers + voice + live XHR/Fetch APIs & field schemas) and auto-compile an AI-executable playbook.
 - [**agent-survival-kit**](https://github.com/diaomaonoble/agent-survival-kit) — 4 zero-dependency CLI utilities distilled from 4,400+ AI Agent debugging logs (Edge/Chrome CDP Doctor, Windows Shell & Zero-False-Positive Leak Guard, P0 Collection Gate, USB/Driver Diag).
 - [**practical-agent-skills**](https://github.com/diaomaonoble/practical-agent-skills) — Curated Agent Skills for React virtual-scroll CDP extraction, single-file HTML dashboards, Chinese PDF, offline HTML/EPUB archives & privacy-audit packaging.
 
